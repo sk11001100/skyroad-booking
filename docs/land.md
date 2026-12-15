@@ -85,6 +85,11 @@ For climbers with a permit only.
 
 ## Four ways to travel
 
+Travellers are visitors of today. A role is what you do on the road, with the
+kit, the animal and the guide that go with it. The people who live and work
+along the roads are the hosts: they keep the shelters, lead the caravans, run
+the ranches and hold the keeps.
+
 | Role | What you do | Your fixed day |
 |---|---|---|
 | Climber | Walk in with a rope team and train on the way | Summit day, which has a daily limit |
