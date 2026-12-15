@@ -31,6 +31,12 @@ Planned and written down, not built yet:
   Dune to the Three Roads Race. Some have fixed dates, some follow the moon,
   some are announced when nature allows, and some only run if enough people
   sign up. See [docs/land.md](docs/land.md#the-year).
+- A thing to do on every day of the Sand Road, from camel school to land
+  sailing on the dry lake, each with its own limit on places.
+- Groups with a good mix of ages, built by holding places and opening them
+  thirty days before departure. See [docs/land.md](docs/land.md#groups).
+- Waves: the groups of all open roads reach Roads End on the same day, for the
+  Meeting of the Roads. See [docs/land.md](docs/land.md#arriving-together).
 
 ## Run it
 
