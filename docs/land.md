@@ -39,6 +39,22 @@ a shelter can have a free bed and still be full.
 | 7 | Black Rocks | 2,380 m | Shelter | A warm spring in a field of black lava |
 | 8 | Stone Gate | 2,900 m | Caravan yard | The mouth of the canyon |
 
+A desert can be the same for a week. This one is not: every day on this road
+has its own landscape and one thing to do. Places are limited by what the thing
+needs: boards, carts, a guide or the size of a pool.
+
+| Day | To | Landscape | The thing of the day | Limit |
+|---|---|---|---|---|
+| 1 | Last Well | The edge of the desert | Camel school: load, mount and lead your own camel | One camel for each traveller |
+| 2 | Red Dunes | Red dunes | Sandboarding down the dunes at sunset | The number of boards |
+| 3 | Great Dune | The highest dune | Climb the crest for sunset and hear the dune sing as the sand slides | The beds in the shelter |
+| 4 | Dry Lake | A flat lake bed | Land sailing in a small cart with a sail | The number of carts. It needs wind |
+| 5 | Palm Wells | An oasis | Swim in the spring pool and eat bread baked in hot sand | None |
+| 6 | Wind Gap | Rock ridges | See the old rock carvings and the ruined caravan fort | The size of the guide's group |
+| 7 | Black Rocks | A field of black lava | Walk through a lava cave, then bathe in the warm spring under the stars | The places in the pool |
+| 8 | Stone Gate | A red canyon | Walk the narrow canyon and swim in its rock pools | The size of the guide's group |
+| 9 | Roads End | The mountain | The Meeting of the Roads | |
+
 ### The Drove Road (grassland) · 7 nights · 190 km
 
 High open grass, long stages, big sky. This is cattle country, and the stages
