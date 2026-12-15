@@ -59,9 +59,9 @@ public class AtlasTests
         var road = Atlas.FindRoad("sand-road")!;
 
         Assert.Equal(940, road.LowestM);
-        Assert.Equal("Salt Pans", road.Stops.MinBy(p => p.HeightM)!.Name);
+        Assert.Equal("Great Dune", road.Stops.MinBy(p => p.HeightM)!.Name);
 
-        // Down 210 m to the Salt Pans, then up 2,410 m to Roads End.
+        // Down 210 m to the Great Dune, then up 2,410 m to Roads End.
         Assert.Equal(210, road.DescentM);
         Assert.Equal(2410, road.AscentM);
     }

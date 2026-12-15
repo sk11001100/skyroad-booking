@@ -32,7 +32,7 @@ can have a free bed and still be full.
 |---|---|---|---|---|
 | 1 | Last Well | 1,090 m | Shelter | The last well before the dunes |
 | 2 | Red Dunes | 1,020 m | Shelter | Water tank |
-| 3 | Salt Pans | 940 m | Shelter | Water tank. The lowest point of the land |
+| 3 | Great Dune | 940 m | Shelter | Water tank. At the foot of the highest dune, in the lowest part of the land |
 | 4 | Dry Lake | 1,010 m | Shelter | Water tank |
 | 5 | Palm Wells | 1,180 m | Caravan yard | Oasis town. Market on Tuesday |
 | 6 | Wind Gap | 1,720 m | Shelter | Water tank |
