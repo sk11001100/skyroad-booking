@@ -99,6 +99,27 @@ For climbers with a permit only.
 - Down another road, as a second leg of the same trip.
 - Turning back early, when someone is ill or a road is closed.
 
+## The year
+
+The roads are not open all year, and each has its own season.
+
+| Road | Open | Why |
+|---|---|---|
+| The Salt Road | 15 September to 15 May | The desert is too hot in summer |
+| The Drove Road | 1 April to 31 October | Snow covers the high grass in winter |
+| The Pass Road | From the Opening of the Pass to 31 October | The passes are under snow until the road crew cuts through |
+| The Summit Route | 10 May to 31 May | The only weeks when the wind drops |
+
+Events come with four kinds of dates:
+
+- **Fixed:** the same day every year, or the same weekend of a month.
+- **From the sky:** worked out from the moon or the sun.
+- **Announced:** nobody knows the day in advance. You join a list, the keeper
+  announces it when it happens, and the first people on the list have 48 hours
+  to confirm.
+- **Needs enough people:** it only runs if enough people sign up by a set day.
+  If not, everyone is told and refunded.
+
 ## Walking times
 
 Times are worked out, not typed in. The rule is the one printed on alpine
