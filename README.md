@@ -1,6 +1,6 @@
-# Skyhigh
+# Skyroad
 
-Booking for a journey to Mount Skyhigh.
+Booking for a journey to Mount Skyroad.
 
 Three roads lead from the town of Three Roads to the mountain: the Salt Road
 across the desert, the Drove Road across the grassland, and the Pass Road
@@ -14,6 +14,37 @@ ranches, caravans and expeditions work by.
 ## Status
 
 Work in progress. This file grows with each feature.
+
+Done so far:
+
+- The land: the mountain, 32 places and four roads, described in
+  [docs/land.md](docs/land.md) and kept as data in
+  [land.json](src/Skyroad.Land/Data/land.json). The data is checked when the
+  API starts, so a road that does not join up stops the program.
+- Walking times worked out from distance, climb and descent, the way alpine
+  signposts do it.
+- An API that serves the land and each road stage by stage.
+
+## Run it
+
+You need the .NET 10 SDK.
+
+```
+dotnet test
+dotnet run --project src/Skyroad.Api
+```
+
+Then open `http://localhost:5080/api/roads/pass-road`. The API describes
+itself at `http://localhost:5080/openapi/v1.json`.
+
+## Layout
+
+| Folder | What is in it |
+|---|---|
+| `src/Skyroad.Land` | The land and its rules. No web code. |
+| `src/Skyroad.Api` | The HTTP API. |
+| `tests/Skyroad.Tests` | Tests for both. |
+| `docs` | The land written down. |
 
 ## Stack
 

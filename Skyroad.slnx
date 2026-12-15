@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Skyroad.Api/Skyroad.Api.csproj" />
+    <Project Path="src/Skyroad.Land/Skyroad.Land.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Skyroad.Tests/Skyroad.Tests.csproj" />
+  </Folder>
+</Solution>

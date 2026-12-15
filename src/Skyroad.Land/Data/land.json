@@ -1,0 +1,108 @@
+{
+  "mountain": { "name": "Mount Skyroad", "heightM": 9120 },
+  "places": [
+    { "id": "three-roads", "name": "Three Roads", "heightM": 1150, "kind": "town", "note": "Where the desert, the grassland and the foothills meet. Every trip starts here." },
+    { "id": "roads-end", "name": "Roads End", "heightM": 3350, "kind": "village", "note": "The market village where the three roads meet again." },
+    { "id": "the-landing", "name": "The Landing", "heightM": 2600, "kind": "port", "note": "The river port half a day below Roads End." },
+
+    { "id": "last-well", "name": "Last Well", "heightM": 1090, "kind": "shelter", "note": "The last well before the dunes." },
+    { "id": "red-dunes", "name": "Red Dunes", "heightM": 1020, "kind": "shelter", "waterTank": true },
+    { "id": "salt-pans", "name": "Salt Pans", "heightM": 940, "kind": "shelter", "waterTank": true, "note": "The lowest point of the land." },
+    { "id": "dry-lake", "name": "Dry Lake", "heightM": 1010, "kind": "shelter", "waterTank": true },
+    { "id": "palm-wells", "name": "Palm Wells", "heightM": 1180, "kind": "caravan-yard", "marketDay": "tuesday", "note": "Oasis town." },
+    { "id": "wind-gap", "name": "Wind Gap", "heightM": 1720, "kind": "shelter", "waterTank": true },
+    { "id": "black-rocks", "name": "Black Rocks", "heightM": 2380, "kind": "shelter", "note": "A spring." },
+    { "id": "stone-gate", "name": "Stone Gate", "heightM": 2900, "kind": "caravan-yard", "note": "The mouth of the canyon." },
+
+    { "id": "fence-end", "name": "Fence End", "heightM": 1300, "kind": "bunkhouse", "note": "Where the last fence stops." },
+    { "id": "long-grass", "name": "Long Grass", "heightM": 1480, "kind": "yurt-camp" },
+    { "id": "windmill", "name": "Windmill", "heightM": 1650, "kind": "bunkhouse", "note": "A ranch with a wind pump." },
+    { "id": "two-rivers", "name": "Two Rivers", "heightM": 1790, "kind": "inn", "marketDay": "thursday", "note": "Market town." },
+    { "id": "antelope-flat", "name": "Antelope Flat", "heightM": 2050, "kind": "yurt-camp" },
+    { "id": "old-corral", "name": "Old Corral", "heightM": 2350, "kind": "bunkhouse" },
+    { "id": "summer-pasture", "name": "Summer Pasture", "heightM": 2800, "kind": "yurt-camp", "note": "Where the herds spend the summer." },
+
+    { "id": "mill-bridge", "name": "Mill Bridge", "heightM": 1620, "kind": "inn" },
+    { "id": "low-keep", "name": "Low Keep", "heightM": 2150, "kind": "keep", "note": "A castle that guards the valley." },
+    { "id": "pine-lodge", "name": "Pine Lodge", "heightM": 2700, "kind": "lodge" },
+    { "id": "pass-hut", "name": "Pass Hut", "heightM": 3300, "kind": "hut", "note": "Under the Low Pass." },
+    { "id": "lake-village", "name": "Lake Village", "heightM": 3050, "kind": "inn", "marketDay": "saturday" },
+    { "id": "high-keep", "name": "High Keep", "heightM": 3500, "kind": "keep" },
+    { "id": "glacier-view", "name": "Glacier View", "heightM": 3700, "kind": "lodge" },
+
+    { "id": "moraine-lodge", "name": "Moraine Lodge", "heightM": 4300, "kind": "lodge" },
+    { "id": "base-camp", "name": "Base Camp", "heightM": 5250, "kind": "camp" },
+    { "id": "camp-one", "name": "Camp One", "heightM": 6050, "kind": "camp", "note": "Above the Icefall." },
+    { "id": "camp-two", "name": "Camp Two", "heightM": 6800, "kind": "camp" },
+    { "id": "camp-three", "name": "Camp Three", "heightM": 7600, "kind": "camp", "note": "Under the Belt." },
+    { "id": "high-camp", "name": "High Camp", "heightM": 8350, "kind": "camp", "note": "On the Shoulder." },
+    { "id": "summit", "name": "Summit", "heightM": 9120, "kind": "summit" }
+  ],
+  "roads": [
+    {
+      "id": "salt-road",
+      "name": "The Salt Road",
+      "landscape": "desert",
+      "summary": "Dunes, salt flats and dry lake beds, then a climb through a canyon. Water is the limit on this road.",
+      "stages": [
+        { "from": "three-roads", "to": "last-well", "distanceKm": 22 },
+        { "from": "last-well", "to": "red-dunes", "distanceKm": 19 },
+        { "from": "red-dunes", "to": "salt-pans", "distanceKm": 24 },
+        { "from": "salt-pans", "to": "dry-lake", "distanceKm": 21 },
+        { "from": "dry-lake", "to": "palm-wells", "distanceKm": 26 },
+        { "from": "palm-wells", "to": "wind-gap", "distanceKm": 23 },
+        { "from": "wind-gap", "to": "black-rocks", "distanceKm": 20 },
+        { "from": "black-rocks", "to": "stone-gate", "distanceKm": 18 },
+        { "from": "stone-gate", "to": "roads-end", "distanceKm": 14 }
+      ]
+    },
+    {
+      "id": "drove-road",
+      "name": "The Drove Road",
+      "landscape": "grassland",
+      "summary": "High open grass, long stages, big sky. The stages are set by how far a herd walks in a day.",
+      "stages": [
+        { "from": "three-roads", "to": "fence-end", "distanceKm": 26 },
+        { "from": "fence-end", "to": "long-grass", "distanceKm": 28 },
+        { "from": "long-grass", "to": "windmill", "distanceKm": 25 },
+        { "from": "windmill", "to": "two-rivers", "distanceKm": 24 },
+        { "from": "two-rivers", "to": "antelope-flat", "distanceKm": 27 },
+        { "from": "antelope-flat", "to": "old-corral", "distanceKm": 23 },
+        { "from": "old-corral", "to": "summer-pasture", "distanceKm": 21 },
+        { "from": "summer-pasture", "to": "roads-end", "distanceKm": 16 }
+      ]
+    },
+    {
+      "id": "pass-road",
+      "name": "The Pass Road",
+      "landscape": "mountain",
+      "summary": "Forest, two high passes and a lake. The shortest road and the hardest. Height is the limit here.",
+      "stages": [
+        { "from": "three-roads", "to": "mill-bridge", "distanceKm": 17 },
+        { "from": "mill-bridge", "to": "low-keep", "distanceKm": 15 },
+        { "from": "low-keep", "to": "pine-lodge", "distanceKm": 13 },
+        { "from": "pine-lodge", "to": "pass-hut", "distanceKm": 11 },
+        { "from": "pass-hut", "to": "lake-village", "distanceKm": 14, "highPoint": { "name": "Low Pass", "heightM": 3880 } },
+        { "from": "lake-village", "to": "high-keep", "distanceKm": 12 },
+        { "from": "high-keep", "to": "glacier-view", "distanceKm": 13, "highPoint": { "name": "High Pass", "heightM": 4260 } },
+        { "from": "glacier-view", "to": "roads-end", "distanceKm": 10 }
+      ]
+    },
+    {
+      "id": "summit-route",
+      "name": "The Summit Route",
+      "landscape": "high-mountain",
+      "permitOnly": true,
+      "summary": "From Roads End to the top. For climbers with a permit only.",
+      "stages": [
+        { "from": "roads-end", "to": "moraine-lodge", "distanceKm": 9 },
+        { "from": "moraine-lodge", "to": "base-camp", "distanceKm": 8 },
+        { "from": "base-camp", "to": "camp-one", "distanceKm": 4 },
+        { "from": "camp-one", "to": "camp-two", "distanceKm": 3 },
+        { "from": "camp-two", "to": "camp-three", "distanceKm": 2.5 },
+        { "from": "camp-three", "to": "high-camp", "distanceKm": 2 },
+        { "from": "high-camp", "to": "summit", "distanceKm": 1.8 }
+      ]
+    }
+  ]
+}
