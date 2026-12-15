@@ -36,7 +36,7 @@ a shelter can have a free bed and still be full.
 | 4 | Dry Lake | 1,010 m | Shelter | Water tank |
 | 5 | Palm Wells | 1,180 m | Caravan yard | Oasis town. Market on Tuesday |
 | 6 | Wind Gap | 1,720 m | Shelter | Water tank |
-| 7 | Black Rocks | 2,380 m | Shelter | A spring |
+| 7 | Black Rocks | 2,380 m | Shelter | A warm spring in a field of black lava |
 | 8 | Stone Gate | 2,900 m | Caravan yard | The mouth of the canyon |
 
 ### The Drove Road (grassland) · 7 nights · 190 km
