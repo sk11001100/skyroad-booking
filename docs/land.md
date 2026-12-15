@@ -130,6 +130,16 @@ Events come with four kinds of dates:
 | The Camel Race | Dry Lake | The second Saturday of March | Ride in the beginners' race on the flat lake bed | Extra water is carted in, so the number of places depends on the water |
 | When the Lake Returns | Dry Lake | Announced, most often between December and February | See the lake filled after rain, a mirror for the whole sky | Nobody knows the day. Join the list |
 
+### Events on the Drove Road
+
+| Event | Where | When | What you do | The catch |
+|---|---|---|---|---|
+| Night of the Grass Fires | Fence End | Announced, in April | Watch the old grass burned off from a ridge, lines of fire to the horizon | The day depends on the wind. Join the list |
+| The Horse Fair | Two Rivers | The first Friday, Saturday and Sunday of June | Try and trade horses, with races and wrestling | Peddlers can rent a stall. The inn sells out |
+| The Long Table | Windmill | The last Saturday of August | Harvest supper at one table a hundred metres long in the grass | Seats are limited by the length of the table |
+| The Wild Horse Gather | Antelope Flat | Three days in the second week of September | Ride with the hands who bring in the free herd | Good riders only. Runs with 12 riders or more, 30 at most |
+| The Autumn Drive | Summer Pasture down to Fence End | Leaves on 15 October | Bring the herds down before the snow | Runs with 8 riders or more, 20 at most. It is also a way home |
+
 ## Walking times
 
 Times are worked out, not typed in. The rule is the one printed on alpine
