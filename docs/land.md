@@ -24,7 +24,7 @@ Each road leaves Three Roads and ends at Roads End.
 
 ### The Sand Road (desert) · 8 nights · 187 km
 
-Dunes, salt flats and dry lake beds, then a climb through a canyon. Water is
+A sea of sand dunes, a dry lake and an oasis, then a climb through a canyon. Water is
 the limit on this road: it is carried out to the shelters by cart, so a shelter
 can have a free bed and still be full.
 
