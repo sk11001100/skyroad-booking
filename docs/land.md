@@ -24,9 +24,9 @@ Each road leaves Three Roads and ends at Roads End.
 
 ### The Sand Road (desert) · 8 nights · 187 km
 
-A sea of sand dunes, a dry lake and an oasis, then a climb through a canyon. Water is
-the limit on this road: it is carried out to the shelters by cart, so a shelter
-can have a free bed and still be full.
+A sea of sand dunes, a dry lake and an oasis, then a climb through a canyon.
+Water is the limit on this road: it is carried out to the shelters by cart, so
+a shelter can have a free bed and still be full.
 
 | Night | Stop | Height | Sleep in | Note |
 |---|---|---|---|---|
@@ -126,7 +126,7 @@ Events come with four kinds of dates:
 |---|---|---|---|---|
 | Star Night | Great Dune | The night of each new moon and the nights before and after it | Sleep outside on the sand at the foot of the dune with every lamp out | Only as many places as the shelter has beds |
 | The Night Caravan | Red Dunes to Great Dune | The night of each full moon and the nights before and after it | Cross the dunes by moonlight and sleep through the heat of the day | The stage is walked at night, so the day before and the day after change |
-| The Date Harvest | Palm Wells | The first week of October | Help bring in the dates: climbers go up the palms, everybody sorts and packs, and the week ends with a feast in the gardens | Peddlers can buy dates at the source and carry them up to the Great Market. The caravan yard is full, so most people sleep in the palm gardens |
+| The Date Harvest | Palm Wells | The first week of October | Help bring in the dates: the harvesters climb the palms, everybody sorts and packs, and the week ends with a feast in the gardens | Peddlers can buy dates at the source and carry them up to the Great Market. The caravan yard is full, so most people sleep in the palm gardens |
 | The Camel Race | Dry Lake | The second Saturday of March | Ride in the beginners' race on the flat lake bed | Extra water is carted in, so the number of places depends on the water |
 | When the Lake Returns | Dry Lake | Announced, most often between December and February | See the lake filled after rain, with the dunes standing in still water | Nobody knows the day. Join the list |
 
