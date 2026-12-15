@@ -126,7 +126,7 @@ Events come with four kinds of dates:
 |---|---|---|---|---|
 | Star Night | Great Dune | The night of each new moon and the nights before and after it | Sleep outside on the sand at the foot of the dune with every lamp out | Only as many places as the shelter has beds |
 | The Night Caravan | Red Dunes to Great Dune | The night of each full moon and the nights before and after it | Cross the dunes by moonlight and sleep through the heat of the day | The stage is walked at night, so the day before and the day after change |
-| The Salt Cutting | Salt Pans | The first week of November | Join the caravans that come to cut salt blocks, hundreds of camels on the plain | Peddlers can buy salt at the source. The shelter is full, so most people sleep in the caravan camp |
+| The Date Harvest | Palm Wells | The first week of October | Help bring in the dates: climbers go up the palms, everybody sorts and packs, and the week ends with a feast in the gardens | Peddlers can buy dates at the source and carry them up to the Great Market. The caravan yard is full, so most people sleep in the palm gardens |
 | The Camel Race | Dry Lake | The second Saturday of March | Ride in the beginners' race on the flat lake bed | Extra water is carted in, so the number of places depends on the water |
 | When the Lake Returns | Dry Lake | Announced, most often between December and February | See the lake filled after rain, a mirror for the whole sky | Nobody knows the day. Join the list |
 
