@@ -139,6 +139,16 @@ The mix is then used on the road:
   Wind Gap. A group with many older travellers rides up the Great Dune instead
   of climbing it.
 
+## Arriving together
+
+Trips are booked in waves. A wave has one arrival day at Roads End, and each
+road's group leaves Three Roads on the day that gets it there. The Sand Road
+is a day longer than the other two, so its group leaves a day earlier. A Pass
+Road group leaves earlier too when rest days are added.
+
+The beds at Roads End are shared by the whole wave, so they limit how many
+people all the roads can carry together.
+
 ## The way home
 
 - The river boat from the Landing to Three Roads: two days, set departures, a
