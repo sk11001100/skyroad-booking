@@ -129,6 +129,16 @@ together. The site builds that mix:
   of age or sex.
 - In a search, the departures where you would improve the mix come first.
 
+The mix is then used on the road:
+
+- Daily jobs in the group, such as finding the way, cooking and keeping the
+  water, are given to pairs of different ages.
+- Some events have a heat for mixed pairs: one older and one younger, or one
+  man and one woman.
+- The thing of the day fits the group. A group with children flies kites at
+  Wind Gap. A group with many older travellers rides up the Great Dune instead
+  of climbing it.
+
 ## The way home
 
 - The river boat from the Landing to Three Roads: two days, set departures, a
@@ -164,7 +174,7 @@ Events come with four kinds of dates:
 | Star Night | Great Dune | The night of each new moon and the nights before and after it | Sleep outside on the sand at the foot of the dune with every lamp out | Only as many places as the shelter has beds |
 | The Night Caravan | Red Dunes to Great Dune | The night of each full moon and the nights before and after it | Cross the dunes by moonlight and sleep through the heat of the day | The stage is walked at night, so the day before and the day after change |
 | The Date Harvest | Palm Wells | The first week of October | Help bring in the dates: the harvesters climb the palms, everybody sorts and packs, and the week ends with a feast in the gardens | Peddlers can buy dates at the source and carry them up to the Great Market. The caravan yard is full, so most people sleep in the palm gardens |
-| The Camel Race | Dry Lake | The second Saturday of March | Ride in the beginners' race on the flat lake bed | Extra water is carted in, so the number of places depends on the water |
+| The Camel Race | Dry Lake | The second Saturday of March | Ride in the beginners' race on the flat lake bed, or in the heat for mixed pairs | Extra water is carted in, so the number of places depends on the water |
 | When the Lake Returns | Dry Lake | Announced, most often between December and February | See the lake filled after rain, with the dunes standing in still water | Nobody knows the day. Join the list |
 
 ### Events on the Drove Road
