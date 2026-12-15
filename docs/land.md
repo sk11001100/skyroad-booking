@@ -140,6 +140,23 @@ Events come with four kinds of dates:
 | The Wild Horse Gather | Antelope Flat | Three days in the second week of September | Ride with the hands who bring in the free herd | Good riders only. Runs with 12 riders or more, 30 at most |
 | The Autumn Drive | Summer Pasture down to Fence End | Leaves on 15 October | Bring the herds down before the snow | Runs with 8 riders or more, 20 at most. It is also a way home |
 
+### Events on the Pass Road
+
+| Event | Where | When | What you do | The catch |
+|---|---|---|---|---|
+| The Opening of the Pass | Pass Hut to Lake Village | Announced, usually in the last week of May | Make the first crossing of the year between walls of cut snow | The day is set when the road crew gets through. Join the list |
+| The Midsummer Fires | Pass Hut | The shortest night of the year | See bonfires lit from ridge to ridge | One night, at the smallest stop on the road |
+| The Tournament | High Keep | The third Saturday and Sunday of July | Enter in armour, or take a seat on the wall | Knights need armour that fits. Seats are numbered |
+| The Vigil | Low Keep | Every Friday night from June to September | Keep watch through the night and be made a knight at dawn | Knights only, four each night |
+| Coming Down Day | Lake Village | The last Saturday of September | See the herds come down from the high pastures crowned with flowers | One day, and it is a market day |
+
+### Events for the whole land
+
+| Event | Where | When | What you do | The catch |
+|---|---|---|---|---|
+| The Great Market | Roads End | The week of the second Saturday of October | Be there in the one week when caravans, herds and riders from all three roads arrive together | It is the only week when all three roads are open and busy, so every stop before Roads End fills too |
+| The Three Roads Race | Three Roads to Roads End | Leaves nine days before the Great Market opens | Join one of three teams that leave the same morning, one by each road. The first team to Roads End wins | You choose a road by choosing a team. Each team has a size limit |
+
 ## Walking times
 
 Times are worked out, not typed in. The rule is the one printed on alpine
