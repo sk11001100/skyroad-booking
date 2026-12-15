@@ -149,6 +149,22 @@ Road group leaves earlier too when rest days are added.
 The beds at Roads End are shared by the whole wave, so they limit how many
 people all the roads can carry together.
 
+### The Meeting of the Roads
+
+The evening a wave arrives, and the morning after.
+
+| Part | What happens |
+|---|---|
+| The Gates | At the same hour before sunset each group enters the village by its own gate while the bell rings |
+| The Supper of the Roads | Each road carries part of the meal: dates from the desert, beef and cheese from the grassland, honey and herbs from the mountains. The supper only exists because every group arrived |
+| The Fires | The youngest and the oldest traveller of each road light their road's fire together. Then the fires are joined into one |
+| First Light | Before dawn everyone walks to the ridge to see the sun reach the summit, and sends the climbers off up the Summit Route |
+
+The Meeting is held with the roads that are open. In spring and summer that is
+two roads. In the six weeks of autumn it is all three, and those waves sell
+first. In winter only the Sand Road is open, and its group is met by the
+village.
+
 ## The way home
 
 - The river boat from the Landing to Three Roads: two days, set departures, a
