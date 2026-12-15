@@ -154,7 +154,7 @@ Events come with four kinds of dates:
 
 | Event | Where | When | What you do | The catch |
 |---|---|---|---|---|
-| The Great Market | Roads End | The week of the second Saturday of October | Be there in the one week when caravans, herds and riders from all three roads arrive together | It is the only week when all three roads are open and busy, so every stop before Roads End fills too |
+| The Great Market | Roads End | The week of the second Saturday of October | Be there in the one week when caravans, herds and riders from all three roads arrive together | All three roads are open together for only six weeks a year and this is the busiest of them, so every stop before Roads End fills too |
 | The Three Roads Race | Three Roads to Roads End | Leaves nine days before the Great Market opens | Join one of three teams that leave the same morning, one by each road. The first team to Roads End wins | You choose a road by choosing a team. Each team has a size limit |
 
 ## Walking times
