@@ -113,6 +113,22 @@ the ranches and hold the keeps.
 | Knight | Ride from keep to keep with a squire | Tournament day |
 | Peddler | Lead pack animals and trade in the towns | Market day in each town |
 
+## Groups
+
+Each departure on a road is one group. Its size is set by the smallest stop on
+the road.
+
+A good group is a mix: old and young, men and women, people alone and people
+together. The site builds that mix:
+
+- When booking, each traveller gives an age band. Saying whether you are a man
+  or a woman is optional.
+- The site shows the make-up of every group so far, without names.
+- Some places in each group are held to keep the balance. Thirty days before
+  departure every held place opens to anyone, so nobody is turned away because
+  of age or sex.
+- In a search, the departures where you would improve the mix come first.
+
 ## The way home
 
 - The river boat from the Landing to Three Roads: two days, set departures, a
