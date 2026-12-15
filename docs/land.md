@@ -99,6 +99,64 @@ For climbers with a permit only.
 - Down another road, as a second leg of the same trip.
 - Turning back early, when someone is ill or a road is closed.
 
+## The year
+
+The roads are not open all year, and each has its own season.
+
+| Road | Open | Why |
+|---|---|---|
+| The Salt Road | 15 September to 15 May | The desert is too hot in summer |
+| The Drove Road | 1 April to 31 October | Snow covers the high grass in winter |
+| The Pass Road | From the Opening of the Pass to 31 October | The passes are under snow until the road crew cuts through |
+| The Summit Route | 10 May to 31 May | The only weeks when the wind drops |
+
+Events come with four kinds of dates:
+
+- **Fixed:** the same day every year, or the same weekend of a month.
+- **From the sky:** worked out from the moon or the sun.
+- **Announced:** nobody knows the day in advance. You join a list, the keeper
+  announces it when it happens, and the first people on the list have 48 hours
+  to confirm.
+- **Needs enough people:** it only runs if enough people sign up by a set day.
+  If not, everyone is told and refunded.
+
+### Events on the Salt Road
+
+| Event | Where | When | What you do | The catch |
+|---|---|---|---|---|
+| Star Night | Salt Pans | The night of each new moon and the nights before and after it | Sleep outside on the salt with every lamp out | Only as many places as the shelter has beds |
+| The Night Caravan | Red Dunes to Salt Pans | The night of each full moon and the nights before and after it | Cross the dunes by moonlight and sleep through the heat of the day | The stage is walked at night, so the day before and the day after change |
+| The Salt Cutting | Salt Pans | The first week of November | Join the caravans that come to cut salt blocks, hundreds of camels on the plain | Peddlers can buy salt at the source. The shelter is full, so most people sleep in the caravan camp |
+| The Camel Race | Dry Lake | The second Saturday of March | Ride in the beginners' race on the flat lake bed | Extra water is carted in, so the number of places depends on the water |
+| When the Lake Returns | Dry Lake | Announced, most often between December and February | See the lake filled after rain, a mirror for the whole sky | Nobody knows the day. Join the list |
+
+### Events on the Drove Road
+
+| Event | Where | When | What you do | The catch |
+|---|---|---|---|---|
+| Night of the Grass Fires | Fence End | Announced, in April | Watch the old grass burned off from a ridge, lines of fire to the horizon | The day depends on the wind. Join the list |
+| The Horse Fair | Two Rivers | The first Friday, Saturday and Sunday of June | Try and trade horses, with races and wrestling | Peddlers can rent a stall. The inn sells out |
+| The Long Table | Windmill | The last Saturday of August | Harvest supper at one table a hundred metres long in the grass | Seats are limited by the length of the table |
+| The Wild Horse Gather | Antelope Flat | Three days in the second week of September | Ride with the hands who bring in the free herd | Good riders only. Runs with 12 riders or more, 30 at most |
+| The Autumn Drive | Summer Pasture down to Fence End | Leaves on 15 October | Bring the herds down before the snow | Runs with 8 riders or more, 20 at most. It is also a way home |
+
+### Events on the Pass Road
+
+| Event | Where | When | What you do | The catch |
+|---|---|---|---|---|
+| The Opening of the Pass | Pass Hut to Lake Village | Announced, usually in the last week of May | Make the first crossing of the year between walls of cut snow | The day is set when the road crew gets through. Join the list |
+| The Midsummer Fires | Pass Hut | The shortest night of the year | See bonfires lit from ridge to ridge | One night, at the smallest stop on the road |
+| The Tournament | High Keep | The third Saturday and Sunday of July | Enter in armour, or take a seat on the wall | Knights need armour that fits. Seats are numbered |
+| The Vigil | Low Keep | Every Friday night from June to September | Keep watch through the night and be made a knight at dawn | Knights only, four each night |
+| Coming Down Day | Lake Village | The last Saturday of September | See the herds come down from the high pastures crowned with flowers | One day, and it is a market day |
+
+### Events for the whole land
+
+| Event | Where | When | What you do | The catch |
+|---|---|---|---|---|
+| The Great Market | Roads End | The week of the second Saturday of October | Be there in the one week when caravans, herds and riders from all three roads arrive together | All three roads are open together for only six weeks a year and this is the busiest of them, so every stop before Roads End fills too |
+| The Three Roads Race | Three Roads to Roads End | Leaves nine days before the Great Market opens | Join one of three teams that leave the same morning, one by each road. The first team to Roads End wins | You choose a road by choosing a team. Each team has a size limit |
+
 ## Walking times
 
 Times are worked out, not typed in. The rule is the one printed on alpine

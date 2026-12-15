@@ -25,6 +25,13 @@ Done so far:
   signposts do it.
 - An API that serves the land and each road stage by stage.
 
+Planned and written down, not built yet:
+
+- The year: a season for each road and 17 events, from Star Night on the Salt
+  Pans to the Three Roads Race. Some have fixed dates, some follow the moon,
+  some are announced when nature allows, and some only run if enough people
+  sign up. See [docs/land.md](docs/land.md#the-year).
+
 ## Run it
 
 You need the .NET 10 SDK.
