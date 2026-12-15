@@ -1,6 +1,6 @@
-# Skyhigh
+# Skyroad
 
-Booking for a journey to Mount Skyhigh.
+Booking for a journey to Mount Skyroad.
 
 Three roads lead from the town of Three Roads to the mountain: the Salt Road
 across the desert, the Drove Road across the grassland, and the Pass Road

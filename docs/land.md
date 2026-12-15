@@ -5,7 +5,7 @@ real mountain are named: Base Camp, Camp Three, the Icefall.
 
 ## The mountain
 
-**Mount Skyhigh, 9,120 m.** One mountain standing alone, with two summits. Seen
+**Mount Skyroad, 9,120 m.** One mountain standing alone, with two summits. Seen
 from the roads the left summit is the higher one. A long snow ridge, the
 Shoulder, falls away to the right. A dark band of rock, the Belt, crosses the
 upper third of the mountain.
