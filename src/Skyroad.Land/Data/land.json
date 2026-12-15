@@ -40,8 +40,8 @@
   ],
   "roads": [
     {
-      "id": "salt-road",
-      "name": "The Salt Road",
+      "id": "sand-road",
+      "name": "The Sand Road",
       "landscape": "desert",
       "summary": "Dunes, salt flats and dry lake beds, then a climb through a canyon. Water is the limit on this road.",
       "stages": [

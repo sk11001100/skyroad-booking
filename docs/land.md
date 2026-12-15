@@ -22,7 +22,7 @@ upper third of the mountain.
 
 Each road leaves Three Roads and ends at Roads End.
 
-### The Salt Road (desert) · 8 nights · 187 km
+### The Sand Road (desert) · 8 nights · 187 km
 
 Dunes, salt flats and dry lake beds, then a climb through a canyon. Water is
 the limit on this road: it is carried out to the shelters by cart, so a shelter
@@ -105,7 +105,7 @@ The roads are not open all year, and each has its own season.
 
 | Road | Open | Why |
 |---|---|---|
-| The Salt Road | 15 September to 15 May | The desert is too hot in summer |
+| The Sand Road | 15 September to 15 May | The desert is too hot in summer |
 | The Drove Road | 1 April to 31 October | Snow covers the high grass in winter |
 | The Pass Road | From the Opening of the Pass to 31 October | The passes are under snow until the road crew cuts through |
 | The Summit Route | 10 May to 31 May | The only weeks when the wind drops |
@@ -120,7 +120,7 @@ Events come with four kinds of dates:
 - **Needs enough people:** it only runs if enough people sign up by a set day.
   If not, everyone is told and refunded.
 
-### Events on the Salt Road
+### Events on the Sand Road
 
 | Event | Where | When | What you do | The catch |
 |---|---|---|---|---|

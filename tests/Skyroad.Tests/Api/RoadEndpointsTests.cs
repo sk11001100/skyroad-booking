@@ -15,23 +15,23 @@ public class RoadEndpointsTests(WebApplicationFactory<Program> factory) : IClass
         var roads = await _client.GetFromJsonAsync<JsonElement>("/api/roads", TestContext.Current.CancellationToken);
 
         var ids = roads.EnumerateArray().Select(r => r.GetProperty("id").GetString());
-        Assert.Equal(new[] { "salt-road", "drove-road", "pass-road", "summit-route" }, ids);
+        Assert.Equal(new[] { "sand-road", "drove-road", "pass-road", "summit-route" }, ids);
     }
 
     [Fact]
     public async Task A_road_in_the_list_carries_its_totals()
     {
         var roads = await _client.GetFromJsonAsync<JsonElement>("/api/roads", TestContext.Current.CancellationToken);
-        var saltRoad = roads.EnumerateArray().First();
+        var sandRoad = roads.EnumerateArray().First();
 
-        Assert.Equal("The Salt Road", saltRoad.GetProperty("name").GetString());
-        Assert.Equal("desert", saltRoad.GetProperty("landscape").GetString());
-        Assert.Equal(8, saltRoad.GetProperty("nights").GetInt32());
-        Assert.Equal(187, saltRoad.GetProperty("distanceKm").GetDouble());
-        Assert.Equal(940, saltRoad.GetProperty("lowestM").GetInt32());
-        Assert.Equal("Three Roads", saltRoad.GetProperty("start").GetProperty("name").GetString());
-        Assert.Equal("Roads End", saltRoad.GetProperty("end").GetProperty("name").GetString());
-        Assert.False(saltRoad.GetProperty("permitOnly").GetBoolean());
+        Assert.Equal("The Sand Road", sandRoad.GetProperty("name").GetString());
+        Assert.Equal("desert", sandRoad.GetProperty("landscape").GetString());
+        Assert.Equal(8, sandRoad.GetProperty("nights").GetInt32());
+        Assert.Equal(187, sandRoad.GetProperty("distanceKm").GetDouble());
+        Assert.Equal(940, sandRoad.GetProperty("lowestM").GetInt32());
+        Assert.Equal("Three Roads", sandRoad.GetProperty("start").GetProperty("name").GetString());
+        Assert.Equal("Roads End", sandRoad.GetProperty("end").GetProperty("name").GetString());
+        Assert.False(sandRoad.GetProperty("permitOnly").GetBoolean());
     }
 
     [Fact]
@@ -59,7 +59,7 @@ public class RoadEndpointsTests(WebApplicationFactory<Program> factory) : IClass
     [Fact]
     public async Task Place_kinds_with_two_words_are_written_with_a_hyphen()
     {
-        var road = await _client.GetFromJsonAsync<JsonElement>("/api/roads/salt-road", TestContext.Current.CancellationToken);
+        var road = await _client.GetFromJsonAsync<JsonElement>("/api/roads/sand-road", TestContext.Current.CancellationToken);
 
         var kinds = road.GetProperty("stages").EnumerateArray()
             .Select(s => s.GetProperty("to").GetProperty("kind").GetString())
