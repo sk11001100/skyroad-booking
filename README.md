@@ -2,7 +2,7 @@
 
 Booking for a journey to Mount Skyroad.
 
-Three roads lead from the town of Three Roads to the mountain: the Salt Road
+Three roads lead from the town of Three Roads to the mountain: the Sand Road
 across the desert, the Drove Road across the grassland, and the Pass Road
 through the mountains. You choose a road, then choose how you travel it: as a
 climber, a cowboy, a knight or a peddler. The site books the whole trip in one
@@ -27,8 +27,8 @@ Done so far:
 
 Planned and written down, not built yet:
 
-- The year: a season for each road and 17 events, from Star Night on the Salt
-  Pans to the Three Roads Race. Some have fixed dates, some follow the moon,
+- The year: a season for each road and 17 events, from Star Night at the Great
+  Dune to the Three Roads Race. Some have fixed dates, some follow the moon,
   some are announced when nature allows, and some only run if enough people
   sign up. See [docs/land.md](docs/land.md#the-year).
 

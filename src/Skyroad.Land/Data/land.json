@@ -7,7 +7,7 @@
 
     { "id": "last-well", "name": "Last Well", "heightM": 1090, "kind": "shelter", "note": "The last well before the dunes." },
     { "id": "red-dunes", "name": "Red Dunes", "heightM": 1020, "kind": "shelter", "waterTank": true },
-    { "id": "salt-pans", "name": "Salt Pans", "heightM": 940, "kind": "shelter", "waterTank": true, "note": "The lowest point of the land." },
+    { "id": "great-dune", "name": "Great Dune", "heightM": 940, "kind": "shelter", "waterTank": true, "note": "At the foot of the highest dune, in the lowest part of the land." },
     { "id": "dry-lake", "name": "Dry Lake", "heightM": 1010, "kind": "shelter", "waterTank": true },
     { "id": "palm-wells", "name": "Palm Wells", "heightM": 1180, "kind": "caravan-yard", "marketDay": "tuesday", "note": "Oasis town." },
     { "id": "wind-gap", "name": "Wind Gap", "heightM": 1720, "kind": "shelter", "waterTank": true },
@@ -40,15 +40,15 @@
   ],
   "roads": [
     {
-      "id": "salt-road",
-      "name": "The Salt Road",
+      "id": "sand-road",
+      "name": "The Sand Road",
       "landscape": "desert",
-      "summary": "Dunes, salt flats and dry lake beds, then a climb through a canyon. Water is the limit on this road.",
+      "summary": "A sea of sand dunes, a dry lake and an oasis, then a climb through a canyon. Water is the limit on this road.",
       "stages": [
         { "from": "three-roads", "to": "last-well", "distanceKm": 22 },
         { "from": "last-well", "to": "red-dunes", "distanceKm": 19 },
-        { "from": "red-dunes", "to": "salt-pans", "distanceKm": 24 },
-        { "from": "salt-pans", "to": "dry-lake", "distanceKm": 21 },
+        { "from": "red-dunes", "to": "great-dune", "distanceKm": 24 },
+        { "from": "great-dune", "to": "dry-lake", "distanceKm": 21 },
         { "from": "dry-lake", "to": "palm-wells", "distanceKm": 26 },
         { "from": "palm-wells", "to": "wind-gap", "distanceKm": 23 },
         { "from": "wind-gap", "to": "black-rocks", "distanceKm": 20 },

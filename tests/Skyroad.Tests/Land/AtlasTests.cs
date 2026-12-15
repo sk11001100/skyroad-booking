@@ -15,7 +15,7 @@ public class AtlasTests
     }
 
     [Theory]
-    [InlineData("salt-road")]
+    [InlineData("sand-road")]
     [InlineData("drove-road")]
     [InlineData("pass-road")]
     public void The_three_roads_run_from_Three_Roads_to_Roads_End(string roadId)
@@ -41,7 +41,7 @@ public class AtlasTests
     }
 
     [Theory]
-    [InlineData("salt-road", 8, 187)]
+    [InlineData("sand-road", 8, 187)]
     [InlineData("drove-road", 7, 190)]
     [InlineData("pass-road", 7, 105)]
     public void Nights_and_distance_match_the_written_description(string roadId, int nights, double distanceKm)
@@ -54,14 +54,14 @@ public class AtlasTests
     }
 
     [Fact]
-    public void The_Salt_Road_goes_down_before_it_goes_up()
+    public void The_Sand_Road_goes_down_before_it_goes_up()
     {
-        var road = Atlas.FindRoad("salt-road")!;
+        var road = Atlas.FindRoad("sand-road")!;
 
         Assert.Equal(940, road.LowestM);
-        Assert.Equal("Salt Pans", road.Stops.MinBy(p => p.HeightM)!.Name);
+        Assert.Equal("Great Dune", road.Stops.MinBy(p => p.HeightM)!.Name);
 
-        // Down 210 m to the Salt Pans, then up 2,410 m to Roads End.
+        // Down 210 m to the Great Dune, then up 2,410 m to Roads End.
         Assert.Equal(210, road.DescentM);
         Assert.Equal(2410, road.AscentM);
     }
@@ -124,7 +124,7 @@ public class AtlasTests
         Assert.Equal(DayOfWeek.Thursday, Atlas.FindPlace("two-rivers")!.MarketDay);
         Assert.Equal(DayOfWeek.Saturday, Atlas.FindPlace("lake-village")!.MarketDay);
 
-        foreach (var roadId in new[] { "salt-road", "drove-road", "pass-road" })
+        foreach (var roadId in new[] { "sand-road", "drove-road", "pass-road" })
         {
             Assert.Single(Atlas.FindRoad(roadId)!.Stops, p => p.MarketDay is not null);
         }

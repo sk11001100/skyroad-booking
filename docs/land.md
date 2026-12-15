@@ -22,17 +22,17 @@ upper third of the mountain.
 
 Each road leaves Three Roads and ends at Roads End.
 
-### The Salt Road (desert) · 8 nights · 187 km
+### The Sand Road (desert) · 8 nights · 187 km
 
-Dunes, salt flats and dry lake beds, then a climb through a canyon. Water is
-the limit on this road: it is carried out to the shelters by cart, so a shelter
-can have a free bed and still be full.
+A sea of sand dunes, a dry lake and an oasis, then a climb through a canyon.
+Water is the limit on this road: it is carried out to the shelters by cart, so
+a shelter can have a free bed and still be full.
 
 | Night | Stop | Height | Sleep in | Note |
 |---|---|---|---|---|
 | 1 | Last Well | 1,090 m | Shelter | The last well before the dunes |
 | 2 | Red Dunes | 1,020 m | Shelter | Water tank |
-| 3 | Salt Pans | 940 m | Shelter | Water tank. The lowest point of the land |
+| 3 | Great Dune | 940 m | Shelter | Water tank. At the foot of the highest dune, in the lowest part of the land |
 | 4 | Dry Lake | 1,010 m | Shelter | Water tank |
 | 5 | Palm Wells | 1,180 m | Caravan yard | Oasis town. Market on Tuesday |
 | 6 | Wind Gap | 1,720 m | Shelter | Water tank |
@@ -85,6 +85,11 @@ For climbers with a permit only.
 
 ## Four ways to travel
 
+Travellers are visitors of today. A role is what you do on the road, with the
+kit, the animal and the guide that go with it. The people who live and work
+along the roads are the hosts: they keep the shelters, lead the caravans, run
+the ranches and hold the keeps.
+
 | Role | What you do | Your fixed day |
 |---|---|---|
 | Climber | Walk in with a rope team and train on the way | Summit day, which has a daily limit |
@@ -105,7 +110,7 @@ The roads are not open all year, and each has its own season.
 
 | Road | Open | Why |
 |---|---|---|
-| The Salt Road | 15 September to 15 May | The desert is too hot in summer |
+| The Sand Road | 15 September to 15 May | The desert is too hot in summer |
 | The Drove Road | 1 April to 31 October | Snow covers the high grass in winter |
 | The Pass Road | From the Opening of the Pass to 31 October | The passes are under snow until the road crew cuts through |
 | The Summit Route | 10 May to 31 May | The only weeks when the wind drops |
@@ -120,15 +125,15 @@ Events come with four kinds of dates:
 - **Needs enough people:** it only runs if enough people sign up by a set day.
   If not, everyone is told and refunded.
 
-### Events on the Salt Road
+### Events on the Sand Road
 
 | Event | Where | When | What you do | The catch |
 |---|---|---|---|---|
-| Star Night | Salt Pans | The night of each new moon and the nights before and after it | Sleep outside on the salt with every lamp out | Only as many places as the shelter has beds |
-| The Night Caravan | Red Dunes to Salt Pans | The night of each full moon and the nights before and after it | Cross the dunes by moonlight and sleep through the heat of the day | The stage is walked at night, so the day before and the day after change |
-| The Salt Cutting | Salt Pans | The first week of November | Join the caravans that come to cut salt blocks, hundreds of camels on the plain | Peddlers can buy salt at the source. The shelter is full, so most people sleep in the caravan camp |
+| Star Night | Great Dune | The night of each new moon and the nights before and after it | Sleep outside on the sand at the foot of the dune with every lamp out | Only as many places as the shelter has beds |
+| The Night Caravan | Red Dunes to Great Dune | The night of each full moon and the nights before and after it | Cross the dunes by moonlight and sleep through the heat of the day | The stage is walked at night, so the day before and the day after change |
+| The Date Harvest | Palm Wells | The first week of October | Help bring in the dates: the harvesters climb the palms, everybody sorts and packs, and the week ends with a feast in the gardens | Peddlers can buy dates at the source and carry them up to the Great Market. The caravan yard is full, so most people sleep in the palm gardens |
 | The Camel Race | Dry Lake | The second Saturday of March | Ride in the beginners' race on the flat lake bed | Extra water is carted in, so the number of places depends on the water |
-| When the Lake Returns | Dry Lake | Announced, most often between December and February | See the lake filled after rain, a mirror for the whole sky | Nobody knows the day. Join the list |
+| When the Lake Returns | Dry Lake | Announced, most often between December and February | See the lake filled after rain, with the dunes standing in still water | Nobody knows the day. Join the list |
 
 ### Events on the Drove Road
 
