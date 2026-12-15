@@ -1,0 +1,107 @@
+# The land
+
+Everything here is invented. Names are plain on purpose, the way camps on a
+real mountain are named: Base Camp, Camp Three, the Icefall.
+
+## The mountain
+
+**Mount Skyhigh, 9,120 m.** One mountain standing alone, with two summits. Seen
+from the roads the left summit is the higher one. A long snow ridge, the
+Shoulder, falls away to the right. A dark band of rock, the Belt, crosses the
+upper third of the mountain.
+
+## The towns
+
+| Place | Height | What it is |
+|---|---|---|
+| Three Roads | 1,150 m | The town where the desert, the grassland and the foothills meet, on the Milk River. Every trip starts here. Kit store, stables, boat quay. |
+| Roads End | 3,350 m | The market village where the three roads meet again. Travellers stop here. Climbers go on. |
+| The Landing | 2,600 m | The river port half a day below Roads End. Boats go down to Three Roads in two days with the current. They are hauled back up in five. |
+
+## The three roads
+
+Each road leaves Three Roads and ends at Roads End.
+
+### The Salt Road (desert) · 8 nights · 187 km
+
+Dunes, salt flats and dry lake beds, then a climb through a canyon. Water is
+the limit on this road: it is carried out to the shelters by cart, so a shelter
+can have a free bed and still be full.
+
+| Night | Stop | Height | Sleep in | Note |
+|---|---|---|---|---|
+| 1 | Last Well | 1,090 m | Shelter | The last well before the dunes |
+| 2 | Red Dunes | 1,020 m | Shelter | Water tank |
+| 3 | Salt Pans | 940 m | Shelter | Water tank. The lowest point of the land |
+| 4 | Dry Lake | 1,010 m | Shelter | Water tank |
+| 5 | Palm Wells | 1,180 m | Caravan yard | Oasis town. Market on Tuesday |
+| 6 | Wind Gap | 1,720 m | Shelter | Water tank |
+| 7 | Black Rocks | 2,380 m | Shelter | A spring |
+| 8 | Stone Gate | 2,900 m | Caravan yard | The mouth of the canyon |
+
+### The Drove Road (grassland) · 7 nights · 190 km
+
+High open grass, long stages, big sky. This is cattle country, and the stages
+are set by how far a herd walks in a day.
+
+| Night | Stop | Height | Sleep in | Note |
+|---|---|---|---|---|
+| 1 | Fence End | 1,300 m | Bunkhouse | Where the last fence stops |
+| 2 | Long Grass | 1,480 m | Yurt camp | |
+| 3 | Windmill | 1,650 m | Bunkhouse | A ranch with a wind pump |
+| 4 | Two Rivers | 1,790 m | Inn | Market town. Market on Thursday |
+| 5 | Antelope Flat | 2,050 m | Yurt camp | |
+| 6 | Old Corral | 2,350 m | Bunkhouse | |
+| 7 | Summer Pasture | 2,800 m | Yurt camp | Where the herds spend the summer |
+
+### The Pass Road (mountains) · 7 nights · 105 km
+
+Forest, two high passes and a lake. The shortest road and the hardest. Height
+is the limit here: the site adds rest days so nobody climbs too fast.
+
+| Night | Stop | Height | Sleep in | Note |
+|---|---|---|---|---|
+| 1 | Mill Bridge | 1,620 m | Inn | |
+| 2 | Low Keep | 2,150 m | Keep | A castle that guards the valley |
+| 3 | Pine Lodge | 2,700 m | Lodge | |
+| 4 | Pass Hut | 3,300 m | Hut | Under the Low Pass (3,880 m), crossed the next morning |
+| 5 | Lake Village | 3,050 m | Inn | Market on Saturday |
+| 6 | High Keep | 3,500 m | Keep | |
+| 7 | Glacier View | 3,700 m | Lodge | Reached over the High Pass (4,260 m) |
+
+## Above Roads End: the Summit Route
+
+For climbers with a permit only.
+
+| Stop | Height | Sleep in |
+|---|---|---|
+| Moraine Lodge | 4,300 m | Lodge |
+| Base Camp | 5,250 m | Tents |
+| Camp One | 6,050 m | Tents, above the Icefall |
+| Camp Two | 6,800 m | Tents |
+| Camp Three | 7,600 m | Tents, under the Belt |
+| High Camp | 8,350 m | Tents, on the Shoulder |
+| Summit | 9,120 m | |
+
+## Four ways to travel
+
+| Role | What you do | Your fixed day |
+|---|---|---|
+| Climber | Walk in with a rope team and train on the way | Summit day, which has a daily limit |
+| Cowboy | Ride with a herd | The cattle drive, which leaves on set dates |
+| Knight | Ride from keep to keep with a squire | Tournament day |
+| Peddler | Lead pack animals and trade in the towns | Market day in each town |
+
+## The way home
+
+- The river boat from the Landing to Three Roads: two days, set departures, a
+  limited number of seats.
+- Down another road, as a second leg of the same trip.
+- Turning back early, when someone is ill or a road is closed.
+
+## Walking times
+
+Times are worked out, not typed in. The rule is the one printed on alpine
+signposts: 4 km an hour on the flat, 300 m of climb an hour, 500 m of descent
+an hour. Take the longer of the flat time and the height time, and add half of
+the shorter.
