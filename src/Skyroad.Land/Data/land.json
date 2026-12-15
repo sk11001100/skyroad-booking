@@ -11,7 +11,7 @@
     { "id": "dry-lake", "name": "Dry Lake", "heightM": 1010, "kind": "shelter", "waterTank": true },
     { "id": "palm-wells", "name": "Palm Wells", "heightM": 1180, "kind": "caravan-yard", "marketDay": "tuesday", "note": "Oasis town." },
     { "id": "wind-gap", "name": "Wind Gap", "heightM": 1720, "kind": "shelter", "waterTank": true },
-    { "id": "black-rocks", "name": "Black Rocks", "heightM": 2380, "kind": "shelter", "note": "A spring." },
+    { "id": "black-rocks", "name": "Black Rocks", "heightM": 2380, "kind": "shelter", "note": "A warm spring in a field of black lava." },
     { "id": "stone-gate", "name": "Stone Gate", "heightM": 2900, "kind": "caravan-yard", "note": "The mouth of the canyon." },
 
     { "id": "fence-end", "name": "Fence End", "heightM": 1300, "kind": "bunkhouse", "note": "Where the last fence stops." },

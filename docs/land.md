@@ -36,8 +36,24 @@ a shelter can have a free bed and still be full.
 | 4 | Dry Lake | 1,010 m | Shelter | Water tank |
 | 5 | Palm Wells | 1,180 m | Caravan yard | Oasis town. Market on Tuesday |
 | 6 | Wind Gap | 1,720 m | Shelter | Water tank |
-| 7 | Black Rocks | 2,380 m | Shelter | A spring |
+| 7 | Black Rocks | 2,380 m | Shelter | A warm spring in a field of black lava |
 | 8 | Stone Gate | 2,900 m | Caravan yard | The mouth of the canyon |
+
+A desert can be the same for a week. This one is not: every day on this road
+has its own landscape and one thing to do. Places are limited by what the thing
+needs: boards, carts, a guide or the size of a pool.
+
+| Day | To | Landscape | The thing of the day | Limit |
+|---|---|---|---|---|
+| 1 | Last Well | The edge of the desert | Camel school: load, mount and lead your own camel | One camel for each traveller |
+| 2 | Red Dunes | Red dunes | Sandboarding down the dunes at sunset | The number of boards |
+| 3 | Great Dune | The highest dune | Climb the crest for sunset and hear the dune sing as the sand slides | The beds in the shelter |
+| 4 | Dry Lake | A flat lake bed | Land sailing in a small cart with a sail | The number of carts. It needs wind |
+| 5 | Palm Wells | An oasis | Swim in the spring pool and eat bread baked in hot sand | None |
+| 6 | Wind Gap | Rock ridges | See the old rock carvings and the ruined caravan fort | The size of the guide's group |
+| 7 | Black Rocks | A field of black lava | Walk through a lava cave, then bathe in the warm spring under the stars | The places in the pool |
+| 8 | Stone Gate | A red canyon | Walk the narrow canyon and swim in its rock pools | The size of the guide's group |
+| 9 | Roads End | The mountain | The Meeting of the Roads | |
 
 ### The Drove Road (grassland) · 7 nights · 190 km
 
@@ -97,6 +113,58 @@ the ranches and hold the keeps.
 | Knight | Ride from keep to keep with a squire | Tournament day |
 | Peddler | Lead pack animals and trade in the towns | Market day in each town |
 
+## Groups
+
+Each departure on a road is one group. Its size is set by the smallest stop on
+the road.
+
+A good group is a mix: old and young, men and women, people alone and people
+together. The site builds that mix:
+
+- When booking, each traveller gives an age band. Saying whether you are a man
+  or a woman is optional.
+- The site shows the make-up of every group so far, without names.
+- Some places in each group are held to keep the balance. Thirty days before
+  departure every held place opens to anyone, so nobody is turned away because
+  of age or sex.
+- In a search, the departures where you would improve the mix come first.
+
+The mix is then used on the road:
+
+- Daily jobs in the group, such as finding the way, cooking and keeping the
+  water, are given to pairs of different ages.
+- Some events have a heat for mixed pairs: one older and one younger, or one
+  man and one woman.
+- The thing of the day fits the group. A group with children flies kites at
+  Wind Gap. A group with many older travellers rides up the Great Dune instead
+  of climbing it.
+
+## Arriving together
+
+Trips are booked in waves. A wave has one arrival day at Roads End, and each
+road's group leaves Three Roads on the day that gets it there. The Sand Road
+is a day longer than the other two, so its group leaves a day earlier. A Pass
+Road group leaves earlier too when rest days are added.
+
+The beds at Roads End are shared by the whole wave, so they limit how many
+people all the roads can carry together.
+
+### The Meeting of the Roads
+
+The evening a wave arrives, and the morning after.
+
+| Part | What happens |
+|---|---|
+| The Gates | At the same hour before sunset each group enters the village by its own gate while the bell rings |
+| The Supper of the Roads | Each road carries part of the meal: dates from the desert, beef and cheese from the grassland, honey and herbs from the mountains. The supper only exists because every group arrived |
+| The Fires | The youngest and the oldest traveller of each road light their road's fire together. Then the fires are joined into one |
+| First Light | Before dawn everyone walks to the ridge to see the sun reach the summit, and sends the climbers off up the Summit Route |
+
+The Meeting is held with the roads that are open. In spring and summer that is
+two roads. In the six weeks of autumn it is all three, and those waves sell
+first. In winter only the Sand Road is open, and its group is met by the
+village.
+
 ## The way home
 
 - The river boat from the Landing to Three Roads: two days, set departures, a
@@ -132,7 +200,7 @@ Events come with four kinds of dates:
 | Star Night | Great Dune | The night of each new moon and the nights before and after it | Sleep outside on the sand at the foot of the dune with every lamp out | Only as many places as the shelter has beds |
 | The Night Caravan | Red Dunes to Great Dune | The night of each full moon and the nights before and after it | Cross the dunes by moonlight and sleep through the heat of the day | The stage is walked at night, so the day before and the day after change |
 | The Date Harvest | Palm Wells | The first week of October | Help bring in the dates: the harvesters climb the palms, everybody sorts and packs, and the week ends with a feast in the gardens | Peddlers can buy dates at the source and carry them up to the Great Market. The caravan yard is full, so most people sleep in the palm gardens |
-| The Camel Race | Dry Lake | The second Saturday of March | Ride in the beginners' race on the flat lake bed | Extra water is carted in, so the number of places depends on the water |
+| The Camel Race | Dry Lake | The second Saturday of March | Ride in the beginners' race on the flat lake bed, or in the heat for mixed pairs | Extra water is carted in, so the number of places depends on the water |
 | When the Lake Returns | Dry Lake | Announced, most often between December and February | See the lake filled after rain, with the dunes standing in still water | Nobody knows the day. Join the list |
 
 ### Events on the Drove Road
